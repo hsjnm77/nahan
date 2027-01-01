@@ -5,4 +5,4 @@ compatibility_date = "2024-11-01"
 [[d1_databases]]
 binding = "IOT_DB"
 database_name = "nahan-db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "5630304c-e6bb-44a7-9058-78dac13caabe"
