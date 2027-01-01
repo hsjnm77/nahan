@@ -13,4 +13,4 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: python3 deploy.py --target pages --format encoded --name nahan-pages --db-name nahan-db --db-id 5630304c-e6bb-44a7-9058-78dac13caabe --yes
+        run: python3 deploy.py --target pages --format encoded --project-name nahan-pages --d1-name nahan-db --d1-id 5630304c-e6bb-44a7-9058-78dac13caabe --non-interactive
