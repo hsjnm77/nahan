@@ -1,6 +1,7 @@
 {
   "name": "nahan",
   "version": "2.9.4",
+  "description": "deploy",
   "type": "module",
   "scripts": { "build": "node --check _worker.js" },
   "devDependencies": { "wrangler": "^4.0.0" }
